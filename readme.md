@@ -3,7 +3,7 @@
 <h3>👩‍💻  shino369 / Anthony Wong</h3>
 Trilingual Software Engineer living in Tokyo
 
-Procient in English (TOEIC 910), Japanese (JLPT N1), and Chinese (Native)
+Procient in English, Japanese, and Chinese
 
 <br/>
 Do not use github frequently, so you can barely see anything here💤
