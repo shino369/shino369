@@ -1,6 +1,6 @@
 ## [object Object]
 
-<h3>👩‍💻  shino369 / Anthony Wong</h3>
+<h3>👩‍💻  shino369</h3>
 Trilingual Software Engineer living in Tokyo
 
 Procient in English, Japanese, and Chinese
