@@ -1,9 +1,9 @@
 ## [object Object]
 
 <h3>👩‍💻  shino369</h3>
-Trilingual Software Engineer living in Tokyo
+Trilingual Software Engineer in Tokyo (English, Japanese, Chinese)
 
-Procient in English, Japanese, and Chinese
+Nerd, kimo-ota👾
 
 <br/>
 Do not use github frequently, so you can barely see anything here💤
@@ -22,7 +22,7 @@ Do not use github frequently, so you can barely see anything here💤
 
 ##
 
-<h3>🛠 Language and tools</h3>
+<h3>🛠 Languages and tools</h3>
 
 ###
 
