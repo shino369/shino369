@@ -6,7 +6,7 @@ Trilingual Software Engineer in Tokyo (English, Japanese, Chinese)
 Nerd, kimo-ota👾
 
 <br/>
-Do not use github frequently, so you can barely see anything here💤
+Do not use github frequently, and most repos are private so you can barely see anything here💤
 
 [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=shino369&layout=donut&bg_color=0D1117&text_color=c9d1d9&title_color=435ebf&hide_border=true&hide=c%2B%2B,html,cmake,mdx,css,swift,scss,ruby,c)](#)
 
