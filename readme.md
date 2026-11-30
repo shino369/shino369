@@ -12,14 +12,6 @@ Do not use github frequently, and most repos are private so you can barely see a
 
 ###
 
-<div>
-  <a href="https://www.linkedin.com/in/aw3939/">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
-  </a>
-</div>
-
-###
-
 ##
 
 <h3>🛠 Languages and tools</h3>
