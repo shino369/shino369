@@ -30,6 +30,25 @@
 
   <br />
 
+  <p>
+    <a href="https://shino369.github.io/live2d-from-image/">
+      <img
+        width="220"
+        alt="E-chan Live2D — click for interactive HTML demo"
+        src="./assets/echan.webp"
+      />
+    </a>
+  </p>
+  <p>
+    <sub>
+      <a href="https://shino369.github.io/live2d-from-image/">✦ Interactive Live2D Demo ↗ ✦</a>
+      &nbsp;·&nbsp;
+      <a href="https://github.com/shino369/echan">echan</a>
+    </sub>
+  </p>
+
+  <br />
+
   <h3>GitHub Stats</h3>
 
   <p>
@@ -59,54 +78,6 @@
         />
       </picture>
     </a>
-  </p>
-
-  <br />
-
-  <h3>✿ Languages & Tools ✿</h3>
-
-  <p><sub><b>Frontend</b></sub></p>
-  <p>
-    <img height="38" alt="TypeScript" title="TypeScript" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" />
-    <img height="38" alt="JavaScript" title="JavaScript" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" />
-    <img height="38" alt="React" title="React" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" />
-    <img height="38" alt="Next.js" title="Next.js" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" />
-    <img height="38" alt="Redux" title="Redux" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redux/redux-original.svg" />
-    <img height="38" alt="TanStack" title="TanStack" src="https://raw.githubusercontent.com/TanStack/tanstack.com/main/public/images/logos/logo-color-100.png" />
-    <img height="38" alt="Vue.js" title="Vue.js" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vuejs/vuejs-original.svg" />
-    <img height="38" alt="Vite" title="Vite" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitejs/vitejs-original.svg" />
-    <img height="38" alt="Angular" title="Angular" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/angular/angular-original.svg" />
-    <img height="38" alt="RxJS" title="RxJS" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rxjs/rxjs-original.svg" />
-  </p>
-
-  <p><sub><b>Styling & Testing</b></sub></p>
-  <p>
-    <img height="38" alt="Tailwind CSS" title="Tailwind CSS" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" />
-    <img height="38" alt="Material UI" title="Material UI" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/materialui/materialui-plain.svg" />
-    <img height="38" alt="Bootstrap" title="Bootstrap" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" />
-    <img height="38" alt="Jest" title="Jest" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jest/jest-plain.svg" />
-    <img height="38" alt="Vitest" title="Vitest" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitest/vitest-original.svg" />
-    <img height="38" alt="Playwright" title="Playwright" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/playwright/playwright-original.svg" />
-  </p>
-
-  <p><sub><b>Mobile & Backend</b></sub></p>
-  <p>
-    <img height="38" alt="Dart" title="Dart" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dart/dart-original.svg" />
-    <img height="38" alt="Flutter" title="Flutter" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original.svg" />
-    <img height="38" alt="Riverpod" title="Riverpod" src="https://riverpod.dev/ja/img/logo.png" />
-    <img height="38" alt="Node.js" title="Node.js" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" />
-    <img height="38" alt="Java" title="Java" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" />
-    <img height="38" alt="Spring" title="Spring" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" />
-    <img height="38" alt="PHP" title="PHP" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" />
-    <img height="38" alt="CakePHP" title="CakePHP" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cakephp/cakephp-original.svg" />
-  </p>
-
-  <p><sub><b>Cloud & Tools</b></sub></p>
-  <p>
-    <img height="38" alt="Firebase" title="Firebase" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-original.svg" />
-    <img height="38" alt="Docker" title="Docker" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-plain.svg" />
-    <img height="38" alt="Jira" title="Jira" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jira/jira-original.svg" />
-    <img height="38" alt="Figma" title="Figma" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" />
   </p>
 
   <br />
