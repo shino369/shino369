@@ -14,18 +14,18 @@
   <picture>
     <source
       media="(prefers-color-scheme: dark)"
-      srcset="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=18&duration=3200&pause=1000&color=FFB7D5&center=true&vCenter=true&width=520&lines=%F0%9F%91%A9%E2%80%8D%F0%9F%92%BB+Trilingual+Software+Engineer+in+Tokyo;Nerd%2C+average+kimo-ota+%F0%9F%91%BE;en+%E2%9C%A7+ja+%E2%9C%A7+zh-HK"
+      srcset="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=18&duration=3200&pause=1000&color=FFB7D5&center=true&vCenter=true&width=520&lines=Nerd%2C+average+kimo-ota+kusogaijin+SWE+%F0%9F%91%BE;en+%E2%9C%A7+ja+%E2%9C%A7+zh-HK"
     />
     <img
       alt="Typing SVG"
-      src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=18&duration=3200&pause=1000&color=D86C9A&center=true&vCenter=true&width=520&lines=%F0%9F%91%A9%E2%80%8D%F0%9F%92%BB+Trilingual+Software+Engineer+in+Tokyo;Nerd%2C+average+kimo-ota+%F0%9F%91%BE;en+%E2%9C%A7+ja+%E2%9C%A7+zh-HK"
+      src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=18&duration=3200&pause=1000&color=D86C9A&center=true&vCenter=true&width=520&lines=Nerd%2C+average+kimo-ota+kusogaijin+SWE+%F0%9F%91%BE;en+%E2%9C%A7+ja+%E2%9C%A7+zh-HK"
     />
   </picture>
 
   <p>
     <img alt="Tokyo" src="https://img.shields.io/badge/Location-Tokyo%20%F0%9F%97%BC-ffd6e8?style=for-the-badge&labelColor=f48fb1" />
     <img alt="Languages" src="https://img.shields.io/badge/Languages-en%20%E2%9C%A7%20ja%20%E2%9C%A7%20zh--HK-e7d3ff?style=for-the-badge&labelColor=b388eb" />
-    <img alt="Vibe" src="https://img.shields.io/badge/Vibe-average%20kimo--ota%20%F0%9F%91%BE-d0ebff?style=for-the-badge&labelColor=7cc4fa" />
+    <img alt="Vibe" src="https://img.shields.io/badge/Vibe-average%20kimo--ota%20kusogaijin%20SWE%20%F0%9F%91%BE-d0ebff?style=for-the-badge&labelColor=7cc4fa" />
   </p>
 
   <br />
